@@ -1,0 +1,391 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Burst" xml:space="preserve">
+    <value>I8,A,001
+
+
+Q1199,024
+q831
+rN
+S4
+D7
+ZT
+JF
+OD
+R16,0
+f100
+N
+A9,55,0,4,2,2,N,"Rafale : "
+B278,111,0,1,3,9,160,N,"$NUM_CAB"
+A274,53,0,4,2,2,N,"$NUM_CAB"
+A10,300,0,5,2,2,N,"$TRIGRAMME"
+A431,433,0,5,1,1,N,"$DATE"
+A126,638,0,4,2,2,N,"$QUANTIEMMECARRIERTYPE"
+A126,708,0,4,2,2,N,"Nature : $NATURE"
+A126,808,0,3,2,2,N,"$DYNAMIC_VALUE1"
+A126,868,0,3,2,2,N,"$DYNAMIC_VALUE2"
+A44,969,0,4,2,2,N,"Nb commandes :"
+A496,971,0,4,2,2,N,"$NB_COMMANDES"
+A44,1041,0,4,2,2,N,"Quantités : $QTE"
+A44,1111,0,4,2,2,N,"Références : $REF"
+P1
+</value>
+  </data>
+  <data name="Expedition" xml:space="preserve">
+    <value>I8,A,001
+
+
+Q1199,024
+q831
+rN
+S4
+D7
+ZT
+JF
+OD
+R16,0
+f100
+N
+B396,758,3,1,4,12,160,B,"$CARRIER"
+A79,1104,3,3,6,6,N,"$IDENTIF"
+P1
+</value>
+  </data>
+  <data name="ExpeditionSSCC" xml:space="preserve">
+    <value>OD
+q799
+S4
+D5
+ZT
+JF
+R1,0
+
+N
+A273,34,0,3,3,3,N,"$CUSTOMER"
+LE9,109,773,4
+LE6,255,773,4
+A23,172,0,2,2,2,N,"SSCC"
+A245,173,0,2,2,2,N,"$CODE"
+B176,932,0,1E,3,0,159,N,"00$CODE"
+A188,1133,0,1,2,2,N,"(00)$CODE"
+P1
+</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>I8,A,001
+
+
+Q160,024
+q831
+rN
+S4
+D7
+ZT
+JF
+OD
+R175,0
+f100
+N
+B73,53,0,1,2,6,80,N,"123-45-67-89"
+A24,2,0,5,1,1,N,"123-45-67-89"
+P1
+</value>
+  </data>
+  <data name="OrderingGroup" xml:space="preserve">
+    <value>I8,A,001
+Q160,024
+q831
+rN
+S2
+D4
+ZT
+JF
+OD
+R175,0
+f100
+N
+B35,25,0,1,3,9,80,B,"123456"
+P1
+</value>
+  </data>
+  <data name="ProductLot" xml:space="preserve">
+    <value>OD
+q799
+S4
+D9
+ZT
+JF
+
+N
+A12,660,3,3,3,2,N,"$CLI"
+A270,1146,3,3,2,1,N,"$PRODLABL"
+A341,1144,3,3,3,2,N,"$PRODCOD"
+A495,1105,3,3,2,2,N,"EAN"
+A571,1105,3,3,2,2,N,"$BARCODE"
+A489,505,3,3,2,2,N,"LOT"
+A560,507,3,3,2,2,N,"$LOT"
+A671,1101,3,3,2,2,N,"DLUO"
+A675,495,3,3,2,2,N,"Quantity"
+A733,1103,3,3,2,2,N,"$DLUO"
+A726,501,3,3,2,2,N,"$QUANTITY"
+LE240,10,4,1158
+LE423,12,4,1158
+B76,957,3,1E,2,0,118,N,"(XP)$PRODCOD(XL)$LOT"
+A198,964,3,2,2,1,N,"(XP)$PRODCOD(XL)$LOT"
+P1
+</value>
+  </data>
+  <data name="ProductMissing" xml:space="preserve">
+    <value>I8,A,001
+
+
+Q1199,024
+q863
+rN
+S5
+D10
+ZT
+JF
+O
+R32,0
+f100
+N
+LO22,194,2,944
+LO25,25,2,99
+LO761,25,2,99
+LO758,189,2,945
+LO465,190,2,944
+LO22,190,736,2
+LO626,191,3,944
+LO27,123,735,1
+LO24,1134,736,2
+LO24,1076,736,2
+LO24,1021,736,2
+LO24,966,736,1
+LO24,913,736,2
+LO25,856,736,2
+LO25,800,736,2
+LO24,742,736,2
+LO25,685,735,2
+LO25,631,735,2
+LO22,574,736,2
+LO25,517,735,2
+LO23,462,736,1
+LO25,405,735,1
+LO23,350,736,2
+LO25,294,735,2
+LO25,25,735,2
+LO24,239,735,2
+A119,74,0,1,3,3,N,"Commande $CMD"
+A120,40,0,1,2,2,N,"Produits manquants pour $CLI"
+A649,1090,0,1,2,2,N,"$QTE_16"
+A650,1035,0,1,2,2,N,"$QTE_15"
+A649,979,0,1,2,2,N,"$QTE_14"
+A650,927,0,1,2,2,N,"$QTE_13"
+A650,870,0,1,2,2,N,"$QTE_12"
+A650,815,0,1,2,2,N,"$QTE_11"
+A648,761,0,1,2,2,N,"$QTE_10"
+A650,699,0,1,2,2,N,"$QTE_09"
+A650,646,0,1,2,2,N,"$QTE_08"
+A650,590,0,1,2,2,N,"$QTE_07"
+A650,531,0,1,2,2,N,"$QTE_06"
+A649,474,0,1,2,2,N,"$QTE_05"
+A649,420,0,1,2,2,N,"$QTE_04"
+A652,363,0,1,2,2,N,"$QTE_03"
+A652,311,0,1,2,2,N,"$QTE_02"
+A652,251,0,1,2,2,N,"$QTE_01"
+A652,204,0,1,2,2,N,"QTE"
+A504,1092,0,1,2,2,N,"$CON_16"
+A503,1039,0,1,2,2,N,"$CON_15"
+A500,983,0,1,2,2,N,"$CON_14"
+A500,926,0,1,2,2,N,"$CON_13"
+A499,871,0,1,2,2,N,"$CON_12"
+A502,817,0,1,2,2,N,"$CON_11"
+A500,761,0,1,2,2,N,"$CON_10"
+A500,701,0,1,2,2,N,"$CON_09"
+A499,647,0,1,2,2,N,"$CON_08"
+A499,593,0,1,2,2,N,"$CON_07"
+A498,535,0,1,2,2,N,"$CON_06"
+A497,478,0,1,2,2,N,"$CON_05"
+A497,422,0,1,2,2,N,"$CON_04"
+A497,364,0,1,2,2,N,"$CON_03"
+A495,313,0,1,2,2,N,"$CON_02"
+A493,253,0,1,2,2,N,"$CON_01"
+A493,203,0,1,2,2,N,"CTR"
+A115,1092,0,1,2,2,N,"$PRO_16"
+A116,1036,0,1,2,2,N,"$PRO_15"
+A114,981,0,1,2,2,N,"$PRO_14"
+A113,928,0,1,2,2,N,"$PRO_13"
+A114,874,0,1,2,2,N,"$PRO_12"
+A111,818,0,1,2,2,N,"$PRO_11"
+A114,758,0,1,2,2,N,"$PRO_10"
+A111,702,0,1,2,2,N,"$PRO_09"
+A111,649,0,1,2,2,N,"$PRO_08"
+A110,592,0,1,2,2,N,"$PRO_07"
+A112,535,0,1,2,2,N,"$PRO_06"
+A113,478,0,1,2,2,N,"$PRO_05"
+A114,421,0,1,2,2,N,"$PRO_04"
+A112,366,0,1,2,2,N,"$PRO_03"
+A113,312,0,1,2,2,N,"$PRO_02"
+A113,252,0,1,2,2,N,"$PRO_01"
+A113,203,0,1,2,2,N,"Code produit"
+P1
+</value>
+  </data>
+  <data name="Reception" xml:space="preserve">
+    <value>I8,A,001
+
+
+Q160,024
+q831
+rN
+S2
+D4
+ZT
+JF
+OD
+R175,0
+f100
+N
+B47,30,0,1,2,6,80,B,"$CAB"
+P1
+</value>
+  </data>
+  <data name="Zone" xml:space="preserve">
+    <value>I8,A,001
+
+
+Q160,024
+q831
+rN
+S4
+D7
+ZT
+JF
+OD
+R175,0
+f100
+N
+A60,38,0,5,2,2,N,"AB-CD"
+A59,8,0,4,1,1,N,"$DATE"
+P1
+</value>
+  </data>
+</root>

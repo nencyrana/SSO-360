@@ -1,0 +1,660 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AuthorizationNumber" xml:space="preserve">
+    <value>^XA
+^CI28
+^A0R,75,75^FO650,50^FH^FD_4E_C2_B0_20_63_6F_6D_6D_61_6E_64_65_3A $OrderNumber^FS
+^A0R,75,75^FO530,50^FH^FD_4E_C2_B0_20_61_75_74_6F_72_69_73_61_74_69_6F_6E_20_2D_20_63_6F_6C_69_73_3A^FS
+^FO90,50^FB1150,2,0,0,0^A0R,210,210^FH^FD$AuthorizationNumber^FS
+^A0R,50,50^FO40,1050^FH^FD$Page^FS
+^XZ</value>
+    <comment>Imprimer le numéro d'autorisaion de la commande, initialement créé dans le cadre du projet instructions documentaires pour APC</comment>
+  </data>
+  <data name="AuthorizationNumberPallet" xml:space="preserve">
+    <value>^XA
+^CI28
+^A0R,75,75^FO650,50^FH^FD_4E_C2_B0_20_70_61_6C_65_74_74_65_3A $PalletNumber^FS
+^A0R,75,75^FO530,50^FH^FD_4E_C2_B0_20_61_75_74_6F_72_69_73_61_74_69_6F_6E_20_2D_20_70_61_6C_65_74_74_65_3A^FS
+^FO90,50^FB1150,2,0,0,0^A0R,210,210^FH^FD$AuthorizationNumberPallet^FS
+^A0R,50,50^FO40,1050^FH^FD$Page^FS
+^XZ</value>
+    <comment>Imprimer le numéro d'autorisaion de la palette, initialement créé dans le cadre du projet instructions documentaires pour APC</comment>
+  </data>
+  <data name="Burst" xml:space="preserve">
+    <value>^XA
+^MCY
+^XZ
+^XA
+^FWN^CFD,24^PW799^LH0,0
+^CI0^PR2^MNY^MMT^MD0^PON^PMN^LRN
+^XZ
+^XA
+^A0N,57,58^FO18,39^FDRafale : $NUM_CAB^FS
+^BY3^FO220,103^BCN,169,N,N,N^FD&gt;;$NUM_CAB^FS
+^A0N,103,104^FO42,412^FD$TRIGRAMME^FS
+^A0N,57,58^FO525,508^FD$DATE^FS
+^A0N,57,58^FO153,705^FD$QUANTIEMMECARRIERTYPE^FS
+^CI28^A0N,57,58^FO153,775^FH^FDNature : $NATURE^FS^CI0
+^A0N,50,51^FO153,860^FD$DYNAMIC_VALUE1^FS
+^A0N,50,51^FO153,915^FD$DYNAMIC_VALUE2^FS
+^A0N,57,58^FO50,992^FDNb commandes : $NB_COMMANDES^FS
+^A0N,57,58^FO50,1062^FH\^FDQuantit\82s : $QTE^FS
+^A0N,57,58^FO50,1134^FH\^FDR\82f\82rences : $REF^FS
+^PQ1,0,1,Y
+^XZ</value>
+  </data>
+  <data name="BurstPicking" xml:space="preserve">
+    <value>^XA
+
+^CI28
+^FO20,65
+^BY2.5^BCN,155,N,N,N,A^A0,32,25^FD$Barcode
+^FS
+
+^FO10,250^A0,58,51^FDCode Produit :^FS
+^FO12,250^A0,58,51^FDCode Produit :^FS
+^FO10,310^A0,58,51^FD$PRODUCTCODE^FS
+^FO10,370^A0,58,51^FDCode-barres :^FS
+^FO12,370^A0,58,51^FDCode-barres :^FS
+^FO10,430^A0,58,51^FD$BARCODE^FS
+^FO10,490^A0,58,51^FDExternal :^FS
+^FO12,490^A0,58,51^FDExternal :^FS
+^FO10,550^A0,58,51^FD$EXTERNAL^FS
+^FO10,600^A0,58,51^FDLibelle :^FS
+^FO12,600^A0,58,51^FDLibelle :^FS
+^FO10,660^A0,58,51^FD$PRODUCTLABEL^FS
+
+^FO10,750^A0,58,51^FDEMPLACEMENT^FS
+^FO12,750^A0,58,51^FDEMPLACEMENT^FS
+^FO685,750^A0,58,51^FDQTE^FS
+^FO687,750^A0,58,51^FDQTE^FS
+
+^FO10,820^A0,5,2^FD---------------------------------------------------------------------------------------
+^FS
+^FO10,850^A0,58,51^FD$LOCATION1^FS
+^FO685,850^A0,58,51^FD$QTE1^FS
+^FO10,920^A0,5,2^FD---------------------------------------------------------------------------------------
+^FS
+
+^FO10,950^A0,58,51^FD$LOCATION2^FS
+^FO685,950^A0,58,51^FD$QTE2^FS
+^FO10,1020^A0,5,2^FD---------------------------------------------------------------------------------------
+^FS
+
+^FO10,1050^A0,58,51^FD$LOCATION3^FS
+^FO685,1050^A0,58,51^FD$QTE3^FS
+^FO10,1120^A0,5,2^FD---------------------------------------------------------------------------------------
+^FS
+
+^FO10,1150^A0,58,51^FD$LOCATION4^FS
+^FO685,1150^A0,58,51^FD$QTE4^FS
+^XZ</value>
+  </data>
+  <data name="Expedition" xml:space="preserve">
+    <value>&#x10;CT~~CD,~CC^~CT~
+^XA~TA000~JSN^LT0^MNW^MTD^PON^PMN^LH0,0^JMA^PR5,5~SD15^JUS^LRN^CI0^XZ
+^XA
+^MMT
+^PW799
+^LL1199
+^LS0
+^FT268,1178^A0B,313,134^FH\^FD$CARRIER^FS
+^FT772,842^A0B,38,134^FH\^FD$IDENTIF^FS
+^FT413,1179^A0B,142,134^FH\^FD$PICKUP^FS
+^BY5,3,278^FT717,909^BCB,,N,N
+^FD&gt;:$IDENTIF^FS
+^PQ1,0,1,Y^XZ
+</value>
+  </data>
+  <data name="ExpeditionSSCC" xml:space="preserve">
+    <value>^XA
+^MCY
+^XZ
+^XA
+^FWN^CFD,24^PW799^LH0,0
+^CI0^PR2^MNY^MMT^MD0^PON^PMN^LRN
+^XZ
+^XA
+^A0N,49,84^FO273,34^FD$CUSTOMER^FS
+^FO9,111^GB773,4,4,B,0^FS
+^FO6,259^GB773,4,4,B,0^FS
+^A0N,24,48^FO23,175^FDSSCC^FS
+^A0N,24,48^FO245,175^FD$CODE^FS
+^BY2^FO136,946^BCN,161,N,N,Y^FD&gt;:&gt;800$CODE^FS
+^A0N,24,40^FO168,1150^FD(00)$CODE^FS
+^PQ1,0,1,Y
+^XZ</value>
+  </data>
+  <data name="Instruction" xml:space="preserve">
+    <value>^XA
+^CI28
+^A0B,60^FO30,50,^FB1100,20,80,L^FH\^FVCommande: $ORDERNUMBER^FS
+^A0B,60^FO30,10,^FB330,3,10,L^FH\^FVClient: $CUSTOMERCODE^FS
+^A0B,60^FO110,50,^FB1100,20,80,L^FH\^FVCode produit: $PRODUCTCODE^FS
+^A0B,60^FO190,50,^FB1100,20,80,L^FH\^FVInstuction:^FS
+^A0B,50^FO270,50,^FB1100,20,0,L,^FH^FD$INSTRUCTION^FS
+^XZ</value>
+    <comment>Utilsé initialement lors du colisage, si une instruction est renseignée sur une ligne de commande on imprime cette instruction dans une étiquette, une étiquette par produit</comment>
+  </data>
+  <data name="InstructionDocumentaire" xml:space="preserve">
+    <value>^XA
+^CI28
+^FO680,50^GB100,1127,6,B,0^FS
+^A0R,50,50^FO700,70^FH^FD$INSTRUCTION^FS
+^A0R,50,50^FO620,52^FH^FD_4E_C2_B0_20_63_6F_6D_6D_61_6E_64_65_3A $OrderNumber^FS
+^A0R,50,50^FO620,900^FDClient: $Code^FS
+^A0R,50,50^FO550,52^FDDate de colisage: $DateColisage^FS
+^A0R,50,50^FO470,52^FH^FD_4E_C2_B0_20_63_6F_6C_69_73_3A^FS
+^BY3^FO350,50^BCR,120,Y,N,Y^FD&gt;:&gt;8$PackNumber^FS
+^A0R,50,50^FO210,52^FH^FD_4E_C2_B0_20_64_27_69_6E_64_65_78_20_63_6F_6C_69_73_3A^FS
+^BY3^FO90,50^BCR,120,Y,N,Y^FD&gt;:&gt;8$IndexColis^FS
+^A0R,50,50^FO40,1050^FH^FD$Page^FS
+^XZ</value>
+    <comment>Utilisé dans le cas ou la commande est colisée et on attend des documents du client pour les imprimer</comment>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>&#x10;CT~~CD,~CC^~CT~
+^XA~TA000~JSN^LT0^MNW^MTD^PON^PMN^LH0,0^JMA^PR5,5~SD15^JUS^LRN^CI0^XZ
+^XA
+^MMT
+^PW480
+^LL0160
+^LS0
+^BY2,3,85^FT77,158^BCN,,N,N
+^FD&gt;:A01-01-01-01^FS
+^FT8,64^A0N,54,64^FH\^FDA01-01-01-01^FS
+^PQ1,0,1,Y^XZ</value>
+  </data>
+  <data name="MiseADispo" xml:space="preserve">
+    <value>^XA^MUm^LL150,^PW100^LH0,0^FS
+^CI28^PR2,2,2^A0N,5.65371,5.65371^FO8,6.367345^FWN^FH^FD$RefClient - $OrderNumber^FS
+^FO1,13^GB99,0,0.7067138^FS
+^A0N,2.120142,2.120142^FO4,15.63775^FWN^FH^FDEXPEDITEUR^FS
+^FO2,18^GB44,18,0.3533569^FS
+^A0N,1.766785,1.766785^FO5,20.8648^FWN^FH^FD$SenderName^FS
+^A0N,1.766785,1.766785^FO5,23.8648^FWN^FH^FD$SenderAddress1^FS
+^A0N,1.766785,1.766785^FO5,26.8648^FWN^FH^FD$SenderAddress2^FS
+^A0N,1.766785,1.766785^FO5,29.8648^FWN^FH^FD$SenderCity^FS
+^A0N,3.533569,3.533569^FO5,32.72959^FWN^FH^FD$SenderCountry^FS
+^FO47,18^GB52,18,0.3533569^FS
+^A0N,2.120142,2.120142^FO48,19.63775^FWN^FH^FDRef.Client :$RefClient^FS
+^A0N,2.120142,2.120142^FO48,22.63775^FWN^FH^FDNo index :$Index^FS
+^A0N,2.120142,2.120142^FO48,25.63775^FWN^FH^FDPoids :$Weight^FS
+^A0N,2.120142,2.120142^FO48,28.63775^FWN^FH^FDEdite le :$PrintDate^FS
+^A0N,2.120142,2.120142^FO48,31.63775^FWN^FH^FDType de contrôle :$ControlType^FS
+^FO3,37^BY0.351^BCN,27,N,N,N,A^FD$Index^FS
+^A0N,2.120142,2.120142^FO3,68.63776^FWN^FH^FDNo index : $Index^FS
+^A0N,2.120142,2.120142^FO4,74.63776^FWN^FH^FDDESTINATAIRE^FS
+^FO3,77^GB96,32,0.3533569^FS
+^A0N,3.533569,3.533569^FO5,83.72959^FWN^FH^FD$ReceiverFirstName $ReceiverLastName^FS
+^A0N,3.533569,3.533569^FO5,87.72959^FWN^FH^FD$ReceiverAddress1^FS
+^A0N,6.360424,6.360424^FO5,95.91326^FWN^FH^FD$ReceiverPostalCode^FS
+^A0N,3.533569,3.533569^FO35,98.72959^FWN^FH^FD$ReceiverCity^FS
+^A0N,5.20141,5.20141^FO35,80.37755^FWN^FH^FDTotal pièces : ^FS
+^A0N,20.20141,20.20141^FO70,80.37755^FWN^FH^FD$TotalQuantity^FS
+^A0N,5.300354,5.300354^FO35,102.5944^FWN^FH^FD$ReceiverCountry^FS
+^FO3,112^BY0.208^BCN,5,N,N,N,A^FD$OrderNumber^FS
+^A0N,3.533569,3.533569^FO3,118.7296^FWN^FH^FDN° de commande : $OrderNumber^FS
+^A0N,3.533569,3.533569^FO3,125.7296^FWN^FH^FDN° UNIT : $UNIT^FS
+^MUd^XZ</value>
+  </data>
+  <data name="MissedProducts" xml:space="preserve">
+    <value>^XA
+^MCY
+^XZ
+^XA
+^FWN^CFD,24^PW944^LH0,0
+^CI0^PR2^MNY^MTT^MMT^MD0^PON^PMN^LRN
+^XZ
+^XA
+^DFR:TEMP_FMT.ZPL
+^LRN
+^XZ
+^XA
+^XFR:TEMP_FMT.ZPL
+^A0N,42,42^FO60,24^FDEtiquette des produits manquants^FS
+^BY2^FO38,103^BCN,91,Y,N,N^FD&gt;:$OrderNumber^FS
+^A0N,33,34^FO49,222^FH_^FDN_F8 de commande : ^FS
+^A0N,45,46^FO43,259^FD$OrderNumber^FS
+^A0N,33,34^FO418,240^FH_^FDN_F8 Index : ^FS
+^A0N,42,42^FO575,234^FD$Index^FS
+^BY2^FO460,110^BCN,92,Y,N,N^FD&gt;:$Index^FS
+^A0N,30,30^FO131,317^FDCode produit^FS
+^A0N,30,30^FO467,320^FH_^FDQt_82^FS
+^A0N,30,30^FO465,426^FD$q1^FS
+^A0N,30,30^FO532,427^FD$location1^FS
+^A0N,30,30^FO573,318^FDEmplacement^FS
+^BY2^FO34,366^BCN,124,Y,N,Y^FD&gt;:&gt;8$barCode1^FS
+^A0N,30,30^FO463,600^FD$q2^FS
+^A0N,30,30^FO536,603^FD$location2^FS
+^BY2^FO37,547^BCN,124,Y,N,Y^FD&gt;:&gt;8$barCode2^FS
+^BY2^FO36,728^BCN,124,Y,N,Y^FD&gt;:&gt;8$barCode3^FS
+^A0N,30,30^FO465,764^FD$q3^FS
+^A0N,30,30^FO535,769^FD$location3^FS
+^BY2^FO35,915^BCN,124,Y,N,Y^FD&gt;:&gt;8$barCode4^FS
+^A0N,30,30^FO464,947^FD$q4^FS
+^A0N,30,30^FO537,954^FD$location4^FS
+^FO20,352^GB781,6,6,B,0^FS
+^FO800,304^GB6,784,6,B,0^FS
+^FO20,521^GB783,6,6,B,0^FS
+^FO22,698^GB779,6,6,B,0^FS
+^FO22,889^GB776,6,6,B,0^FS
+^FO16,1087^GB790,6,6,B,0^FS
+^FO17,306^GB6,784,6,B,0^FS
+^FO16,301^GB790,6,6,B,0^FS
+^FO449,311^GB6,783,6,B,0^FS
+^FO522,302^GB6,790,6,B,0^FS
+^FO25,68^GB812,6,6,B,0^FS
+^PQ1,0,1,Y
+^XZ
+^XA
+^IDR:TEMP_FMT.ZPL
+^XZ</value>
+  </data>
+  <data name="OrderingGroup" xml:space="preserve">
+    <value>^XA
+^BY2,1,70
+^FO210,20^BCN,,N^FDGroupNumber^FS
+^CF0,90
+^FO450,20^FDCustomerCode^FS
+^CF0,40
+^FO220,110^FDGroupNumber^FS
+^FO440,110^FDCreationDate^FS
+^XZ</value>
+  </data>
+  <data name="PackIndex" xml:space="preserve">
+    <value>^XA
+^MCY
+^XZ
+^XA
+^FWN^CFD,24^PW708^LH0,0
+^CI0^PR2^MNY^MTT^MMT^MD0^PON^PMN^LRN
+^XZ
+^XA
+^DFR:TEMP_FMT.ZPL
+^LRN
+^XZ
+^XA
+^XFR:TEMP_FMT.ZPL
+^BY5^FO538,55^BCR,148,Y,N,Y^FD&gt;:&gt;8$INDEX  ^FS
+^A0R,50,50^FO399,52^FDEmballage: ^FS
+^ADR,36,20^FO404,294^FD$PACKAGETYPE^FS
+^A0R,50,50^FO325,52^FH_^FDDimensions:^FS
+^ADR,36,20^FO328,290^FD $DIMENSIONS^FS
+^A0R,50,50^FO252,52^FDCommentaire:^FS
+^FO90,47^GB156,1127,6,B,0^FS
+^ADR,36,20^FO169,69^FD$COMMENT^FS
+^PQ1,0,1,Y
+^XZ
+^XA
+^IDR:TEMP_FMT.ZPL
+^XZ</value>
+  </data>
+  <data name="PickupParcelLabel" xml:space="preserve">
+    <value>^XA^MUm^LL150,^PW100^LH0,0^FS
+^MUm^LL150,^PW100^LH0,0^FS
+^CI28^PR2,2,2
+^A0N,8,8^FO30,5^FWN^FH^FD_45_6E_6C_C3_A8_76_65_6D_65_6E_74^FS
+^FO1,12^GB99,0,0.7067138^FS
+^A0N,5,5^FO4,14^FWN^FH^FDClient: $Client^FS
+^A0N,5,5^FO4,23^FWN^FH^FDRef Client:^FS 
+^A0N,9,9^FO28,23^FWN^FH^FD$RefClient^FS
+^A0N,5,5^FO55,14^FWN^FH^FD_45_64_69_74_C3_A9_20_6C_65: $PrintDate^FS
+^A0N,4,4^FO3,33^FWN^FH^FD_45_58_50_C3_89_44_49_54_45_55_52^FS
+^^FO3,38^GB96,29,0.4^FS
+^A0N,4,4^FO5,40^FWN^FH^FD$SenderName^FS
+^A0N,4,4^FO5,45^FWN^FH^FD$SenderAddress1^FS
+^A0N,4,4^FO5,50^FWN^FH^FD$SenderAddress2^FS
+^A0N,4,4^FO5,55^FWN^FH^FD$SenderCity^FS
+^A0N,5,5^FO5,60^FWN^FH^FD$SenderCountry^FS
+^FO3,70^BY0.200^BCN,13,N,N,N,A^FD$OrderNumber^FS
+^A0N,4,4^FO3,87^FWN^FH^FDN° de commande :^FS
+^A0N,8,8^FO35,85^FWN^FH^FD$OrderNumber^FS
+^A0N,4,4^FO3,100^FWN^FH^FDNombre de colis : ^FS ^A0N,12,12^FO35,98^FWN^FH^FD$PackCount^FS
+^A0N,4,4^FO3,112^FWN^FH^FDDESTINATAIRE^FS
+^FO3,117^GB96,32,0.4^FS
+^A0N,6,6^FO5,119^FWN^FH^FD$ReceiverName^FS
+^A0N,4,4^FO5,128^FWN^FH^FD$ReceiverAddress1^FS
+^A0N,4,4^FO5,133^FWN^FH^FD$ReceiverPostalCode^FS
+^A0N,4,4^FO5,138^FWN^FH^FD$ReceiverCity^FS
+^A0N,4,4^FO5,143^FWN^FH^FD$ReceiverCountry^FS
+^MUd^XZ</value>
+  </data>
+  <data name="PreparationDocument" xml:space="preserve">
+    <value>^XA
+^CI28
+^LH0,0
+
+^FO720,40^A0R,58,50^FDRafale : ^FS
+^FO720,200^A0R,58,50^FD$BURST^FS
+^FO720,380^A0R,58,50^FDCommande : ^FS
+^FO720,650^A0R,58,50^FD$ORDERCOUNT^FS
+^FO720,850^A0R,58,50^FDEtiquettes : ^FS
+^FO720,1100^A0R,58,50^FD$PARCELCOUNT^FS
+^FO710,30^A0R,238,70^FD__________________________________
+^FS
+
+^FO645,40^A0R,50,50^FDQte^FS
+^FO645,180^A0R,50,50^FDCode produit^FS
+^FO645,620^A0R,50,50^FDLibelle^FS
+^FO645,620^A0R,50,50^FDLibelle^FS
+^FO620,20^A0R,28,10^FD---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+^FS
+
+
+
+^FO560,40^A0R,50,50^FD$QTE1^FS
+^FO560,180^A0R,50,50^FD$PRODUCTCODE1^FS
+^FO560,620^A0R,50,50^FD$PRODUCTLABEL1^FS
+^FO525,20^A0R,28,10^FD---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+^FS
+
+^FO465,40^A0R,50,50^FD$QTE2^FS
+^FO465,180^A0R,50,50^FD$PRODUCTCODE2^FS
+^FO465,620^A0R,50,50^FD$PRODUCTLABEL2^FS
+^FO430,20^A0R,28,10^FD---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+^FS
+
+^FO370,40^A0R,50,50^FD$QTE3^FS
+^FO370,180^A0R,50,50^FD$PRODUCTCODE3^FS
+^FO370,620^A0R,50,50^FD$PRODUCTLABEL3^FS
+^FO335,20^A0R,28,10^FD---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+^FS
+
+^FO275,40^A0R,50,50^FD$QTE4^FS
+^FO275,180^A0R,50,50^FD$PRODUCTCODE4^FS
+^FO275,620^A0R,50,50^FD$PRODUCTLABEL4^FS
+^FO240,20^A0R,28,10^FD---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+^FS
+
+^FO175,40^A0R,50,50^FD$QTE5^FS
+^FO175,180^A0R,50,50^FD$PRODUCTCODE5^FS
+^FO175,620^A0R,50,50^FD$PRODUCTLABEL5^FS
+^FO140,20^A0R,28,10^FD---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+^FS
+
+
+^FO80,40^A0R,50,50^FD$QTE6^FS
+^FO80,180^A0R,50,50^FD$PRODUCTCODE6^FS
+^FO80,620^A0R,50,50^FD$PRODUCTLABEL6^FS
+
+^FO15,1000^A0R,40,40^FDPAGE $PAGE^FS
+
+^XZ</value>
+  </data>
+  <data name="ProductLot" xml:space="preserve">
+    <value>^XA
+^MCY
+^XZ
+^XA
+^FWN^CFD,24^PW799^LH0,0
+^CI0^PR2^MNY^MMT^MD0^PON^PMN^LRN
+^XZ
+^XA
+^A0B,48,56^FO12,571^FD$CLI^FS
+^A0B,32,28^FO270,1026^FD$PRODLABL^FS
+^A0B,48,56^FO341,909^FD$PRODCOD^FS
+^A0B,32,56^FO495,1028^FDEAN^FS
+^A0B,32,56^FO571,876^FD$BARCODE^FS
+^A0B,32,56^FO489,425^FDLOT^FS
+^A0B,32,56^FO560,400^FD$LOT^FS
+^A0B,32,56^FO671,991^FDDLUO^FS
+^A0B,32,56^FO676,318^FDQuantity^FS
+^A0B,32,56^FO733,966^FD$DLUO^FS
+^A0B,32,56^FO727,248^FD$QUANTITY^FS
+^FO240,10^GB4,1175,4,B,0^FS
+^FO423,13^GB4,1175,4,B,0^FS
+^BY2^FO76,439^BCB,118,N,N,Y^FD&gt;:&gt;8(XP)$PRODCOD(XL)$LOT^FS
+^A0B,25,26^FO200,720^FD(XP)$PRODCOD(XL)$LOT^FS
+^PQ1,0,1,Y
+^XZ</value>
+  </data>
+  <data name="ScannedProducts" xml:space="preserve">
+    <value>^XA
+^MCY
+^XZ
+^XA
+^FWN^CFD,24^PW944^LH0,0
+^CI0^PR2^MNY^MTT^MMT^MD0^PON^PMN^LRN
+^XZ
+^XA
+^DFR:TEMP_FMT.ZPL
+^LRN
+^XZ
+^XA
+^XFR:TEMP_FMT.ZPL
+^A0N,42,42^FO60,24^FH_^FDEtiquette des produits contr_93l_82s^FS
+^BY2^FO38,103^BCN,91,Y,N,N^FD&gt;:$OrderNumber^FS
+^A0N,33,34^FO49,222^FH_^FDN_F8 de commande : ^FS
+^A0N,45,46^FO43,259^FD$OrderNumber^FS
+^A0N,33,34^FO418,240^FH_^FDN_F8 Index : ^FS
+^A0N,42,42^FO575,234^FD$Index^FS
+^BY2^FO460,110^BCN,92,Y,N,N^FD&gt;:$Index^FS
+^A0N,30,30^FO106,328^FDCode produit^FS
+^A0N,30,30^FO433,325^FH_^FDQt_82^FS
+^A0N,30,30^FO431,377^FD$q1^FS
+^A0N,30,30^FO516,380^FD$location1^FS
+^A0N,30,30^FO536,323^FDEmplacement^FS
+^A0N,30,30^FO92,378^FD$productCode1^FS
+^A0N,30,30^FO93,435^FD$productCode2^FS
+^A0N,30,30^FO93,479^FD$productCode3^FS
+^A0N,30,30^FO95,528^FD$productCode4^FS
+^A0N,30,30^FO93,579^FD$productCode5^FS
+^A0N,30,30^FO92,628^FD$productCode6^FS
+^A0N,30,30^FO92,675^FD$productCode7^FS
+^A0N,30,30^FO92,731^FD$productCode8^FS
+^A0N,30,30^FO431,431^FD$q2^FS
+^A0N,30,30^FO433,478^FD$q3^FS
+^A0N,30,30^FO430,529^FD$q4^FS
+^A0N,30,30^FO431,578^FD$q5^FS
+^A0N,30,30^FO431,631^FD$q6^FS
+^A0N,30,30^FO431,678^FD$q7^FS
+^A0N,30,30^FO431,731^FD$q8^FS
+^A0N,30,30^FO514,432^FD$location2^FS
+^A0N,30,30^FO512,484^FD$location3^FS
+^A0N,30,30^FO514,526^FD$location4^FS
+^A0N,30,30^FO515,578^FD$location5^FS
+^A0N,30,30^FO516,630^FD$location6^FS
+^A0N,30,30^FO518,684^FD$location7^FS
+^A0N,30,30^FO521,730^FD$location8^FS
+^FO19,306^GB6,864,6,B,0^FS
+^FO24,1055^GB764,6,6,B,0^FS
+^FO784,310^GB6,864,6,B,0^FS
+^FO27,413^GB763,6,6,B,0^FS
+^FO25,465^GB761,6,6,B,0^FS
+^FO24,515^GB759,6,6,B,0^FS
+^FO25,561^GB759,6,6,B,0^FS
+^FO29,615^GB758,6,6,B,0^FS
+^FO22,663^GB765,6,6,B,0^FS
+^FO27,714^GB758,6,6,B,0^FS
+^FO9,71^GB903,6,6,B,0^FS
+^FO25,361^GB761,6,6,B,0^FS
+^FO400,314^GB6,859,6,B,0^FS
+^FO502,311^GB6,864,6,B,0^FS
+^FO22,307^GB765,6,6,B,0^FS
+^FO23,764^GB766,6,6,B,0^FS
+^FO24,812^GB758,6,6,B,0^FS
+^FO24,861^GB767,6,6,B,0^FS
+^FO25,912^GB759,6,6,B,0^FS
+^FO19,953^GB6,16,6,B,0^FS
+^FO25,961^GB761,6,6,B,0^FS
+^FO24,1005^GB767,6,6,B,0^FS
+^A0N,30,30^FO91,774^FD$productCode9^FS
+^A0N,30,30^FO91,828^FD$productCode10^FS
+^A0N,30,30^FO91,873^FD$productCode11^FS
+^A0N,30,30^FO90,923^FD$productCode12^FS
+^A0N,30,30^FO93,972^FD$productCode13^FS
+^A0N,30,30^FO89,1017^FD$productCode14^FS
+^FO27,1114^GB758,6,6,B,0^FS
+^FO20,1168^GB770,6,6,B,0^FS
+^A0N,30,30^FO92,1071^FD$productCode15^FS
+^A0N,30,30^FO93,1130^FD$productCode16^FS
+^A0N,30,30^FO431,779^FD$q9^FS
+^A0N,30,30^FO427,828^FD$q10^FS
+^A0N,30,30^FO425,877^FD$q11^FS
+^A0N,30,30^FO424,925^FD$q12^FS
+^A0N,30,30^FO424,972^FD$q13^FS
+^A0N,30,30^FO424,1022^FD$q14^FS
+^A0N,30,30^FO424,1077^FD$q15^FS
+^A0N,30,30^FO423,1132^FD$q16^FS
+^A0N,30,30^FO521,778^FD$location9^FS
+^A0N,30,30^FO515,826^FD$location10^FS
+^A0N,30,30^FO514,876^FD$location11^FS
+^A0N,30,30^FO509,926^FD$location12^FS
+^A0N,30,30^FO514,972^FD$location13^FS
+^A0N,30,30^FO513,1022^FD$location14^FS
+^A0N,30,30^FO515,1072^FD$location15^FS
+^A0N,30,30^FO514,1131^FD$location16^FS
+^PQ1,0,1,Y
+^XZ
+^XA
+^IDR:TEMP_FMT.ZPL
+^XZ</value>
+  </data>
+  <data name="StockSupportLabel" xml:space="preserve">
+    <value>^XA
+^BY2,1,70
+^FO210,20^BCN,,N^FD$StockSupportId^FS
+^CF0,45
+^FO510,20^FH^FD$StockSupportType^FS
+^CF0,35
+^FO210,110^FD$StockSupportId^FS
+^FO490,110^FD$CreationDate^FS
+^XZ</value>
+    <comment>Etiquettes utilisées pour les supports de stockage, généralement imprimées lors de la création de ces derniers</comment>
+  </data>
+  <data name="SupplierArrival" xml:space="preserve">
+    <value>&#x10;CT~~CD,~CC^~CT~
+^XA~TA000~JSN^LT0^MNW^MTD^PON^PMN^LH0,0^JMA^PR5,5~SD15^JUS^LRN^CI0^XZ
+^XA
+^MMT
+^PW799
+^LL1199
+^LS0
+^FT83,199^A0N,138,144^FH\^FD$DATE^FS
+^FT54,538^A0N,369,364^FH\^FD$CLIENT^FS
+^FT227,732^A0N,28,28^FH\^FDFournisseur: $SUPPLIER_NAME^FS
+^BY6,3,187^FT91,987^BCN,,N,N
+^FD&gt;:$ARRIVAL_ID^FS
+^FT149,671^A0N,28,40^FH\^FDEl\82ment $CURRENT_PACK/$TOTAL_PACK de l'arriv\82e id: $ARRIVAL_NUMBER^FS
+^FT355,1067^A0N,28,28^FH\^FD$ARRIVAL_ID^FS
+^PQ1,0,1,Y^XZ</value>
+  </data>
+</root>

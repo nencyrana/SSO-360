@@ -1,0 +1,30 @@
+<Solution>
+  <Folder Name="/gateway/">
+    <Project Path="Crosslog.Crossdesk.Gateway/Crosslog.Crossdesk.Gateway.csproj" />
+  </Folder>
+  <Folder Name="/lib/">
+    <Project Path="Crosslog.Crossdesk360.Common/Crosslog.Crossdesk360.Common.csproj" />
+    <Project Path="Crosslog.Crossdesk360.Resources/Crosslog.Crossdesk360.Resources.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Core/">
+    <Project Path="Crosslog.Crossdesk360.Application/Crosslog.Crossdesk360.Application.csproj" />
+    <Project Path="Crosslog.Crossdesk360.Domain/Crosslog.Crossdesk360.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/">
+    <Project Path="Crosslog.Crossdesk360.Infrastructure/Crosslog.Crossdesk360.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Presentation/">
+    <Project Path="Crosslog.Crossdesk360.API/Crosslog.Crossdesk360.API.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="Crosslog.Crossdesk360.Architecture.Tests/Crosslog.Crossdesk360.Architecture.Tests.csproj" />
+    <Project Path="Crosslog.Crossdesk360.IntegrationTests/Crosslog.Crossdesk360.IntegrationTests.csproj" />
+    <Project Path="Crosslog.Crossdesk360.Tests/Crosslog.Crossdesk360.Tests.csproj" />
+  </Folder>
+</Solution>
